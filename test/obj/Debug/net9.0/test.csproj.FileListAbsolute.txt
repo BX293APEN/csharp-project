@@ -1,0 +1,14 @@
+D:\WorkSpace\CS\CS\csharp-base\test\obj\Debug\net9.0\test.GeneratedMSBuildEditorConfig.editorconfig
+D:\WorkSpace\CS\CS\csharp-base\test\obj\Debug\net9.0\test.AssemblyInfoInputs.cache
+D:\WorkSpace\CS\CS\csharp-base\test\obj\Debug\net9.0\test.AssemblyInfo.cs
+D:\WorkSpace\CS\CS\csharp-base\test\obj\Debug\net9.0\test.csproj.CoreCompileInputs.cache
+D:\WorkSpace\CS\CS\csharp-base\test\bin\Debug\net9.0\test.exe
+D:\WorkSpace\CS\CS\csharp-base\test\bin\Debug\net9.0\test.deps.json
+D:\WorkSpace\CS\CS\csharp-base\test\bin\Debug\net9.0\test.runtimeconfig.json
+D:\WorkSpace\CS\CS\csharp-base\test\bin\Debug\net9.0\test.dll
+D:\WorkSpace\CS\CS\csharp-base\test\bin\Debug\net9.0\test.pdb
+D:\WorkSpace\CS\CS\csharp-base\test\obj\Debug\net9.0\test.dll
+D:\WorkSpace\CS\CS\csharp-base\test\obj\Debug\net9.0\refint\test.dll
+D:\WorkSpace\CS\CS\csharp-base\test\obj\Debug\net9.0\test.pdb
+D:\WorkSpace\CS\CS\csharp-base\test\obj\Debug\net9.0\test.genruntimeconfig.cache
+D:\WorkSpace\CS\CS\csharp-base\test\obj\Debug\net9.0\ref\test.dll
